@@ -4,7 +4,7 @@
 
 # Agenda
 * Theory updates (Daniel)
-* elSpectro updates (Derek)
+* [elSpectro updates](https://wm1693.box.com/s/3puwi1ib0w8kg1rh9xhs9z5ji2tsd485) (Derek)
 * [Simulation studies on ifarm](https://github.com/jrstevenjlab/eic_spect/wiki/Smeared-simulation-studies) (Justin)
 
 # Minutes
