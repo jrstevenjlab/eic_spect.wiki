@@ -2,6 +2,7 @@
 
 * elSpectro: https://github.com/dglazier/elSpectro
 * jpacPhoto: https://github.com/dwinney/jpacPhoto
+* scripts for simulations on ifarm: https://github.com/jrstevenjlab/eic_spect/tree/master/ifarm
 
 # Possible studies for upcoming simulations
 * Comparison of 1.5 and 3.0 T solenoid field on tracking resolutions
