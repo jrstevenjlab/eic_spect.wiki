@@ -5,4 +5,4 @@
 # Agenda
 * Theory updates
 * elSpectro updates (Derek)
-* [https://github.com/jrstevenjlab/eic_spect/wiki/Smeared-simulation-studies update scripts for simulation on ifarm] (Justin)
+* [Simulation studies on ifarm](https://github.com/jrstevenjlab/eic_spect/wiki/Smeared-simulation-studies) (Justin)
