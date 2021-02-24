@@ -1,6 +1,6 @@
 
 # Upcoming conference/workshop opportunities ([EICUG Page](http://www.eicug.org/web/events/upcoming)):
-* Feb 21: [ECCE kickoff workshop](https://www.ecce-eic.org/feb-21-workshop)
+* February 21: [ECCE kickoff workshop](https://www.ecce-eic.org/feb-21-workshop)
 * March 17-19: [Science and Instrumentation of the Second Interaction Region for the EIC](https://indico.bnl.gov/event/10677/)
 * March 22-23: [Kick-off Meeting for an EIC Detector at IP6 (EIC@IP6)](https://indico.bnl.gov/event/10825/)
 
