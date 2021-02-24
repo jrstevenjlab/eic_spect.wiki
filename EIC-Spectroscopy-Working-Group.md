@@ -1,13 +1,13 @@
 
-# Upcoming conference/workshop opportunities:
-* Jan 25-29: EIC Opportunities for Snowmass https://indico.bnl.gov/event/9376/overview
-* Feb 21: ECCE workshop https://www.ecce-eic.org/feb-21-workshop
-* March: EIC 2nd IR Workshop (TBA)
+# Upcoming conference/workshop opportunities ([EICUG Page](http://www.eicug.org/web/events/upcoming)):
+* Feb 21: [ECCE kickoff workshop](https://www.ecce-eic.org/feb-21-workshop)
+* March 17-19: [Science and Instrumentation of the Second Interaction Region for the EIC](https://indico.bnl.gov/event/10677/)
+* March 22-23: [Kick-off Meeting for an EIC Detector at IP6 (EIC@IP6)](https://indico.bnl.gov/event/10825/)
 
 # Meetings:
 * [Slides from previous meetings](https://wm1693.box.com/s/lyakwzirnu5hk28gomr4sy3813i0f8yw)
 * [[EIC Spectroscopy Meeting: 1.27.21]]
-* [[EIC Spectroscopy Meeting: 2.10.21]]
 
 # Talks at previous workshops:
+* Jan 25-29: EIC Opportunities for Snowmass https://indico.bnl.gov/event/9376/overview
 
