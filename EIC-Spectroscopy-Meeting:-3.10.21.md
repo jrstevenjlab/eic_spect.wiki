@@ -4,7 +4,7 @@
 
 # Agenda
 * Theory updates
-* elSpectro updates
+* [elSpectro updates](https://wm1693.box.com/s/t93nrn9i3sk15y65ekgpv5sejtho4cls) - Derek
 * Transition to simulations for collaboration proposals: [Call for Collaboration Proposals  for Detectors at the EIC](https://www.bnl.gov/eic/CFC.php) with proposal deadline Dec 1, 2021
 * Several parallel collaboration forming efforts, likely all have their own simulation frameworks:
   1. February 21: [ECCE kickoff workshop](https://www.ecce-eic.org/feb-21-workshop) i.e. IP8 (sPHENIX -> EIC)
