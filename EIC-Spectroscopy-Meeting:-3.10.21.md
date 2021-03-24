@@ -11,3 +11,13 @@
   2. March 12-13: [Kick-off Meeting for an EIC Detector at IP6 (EIC@IP6)](https://indico.bnl.gov/event/10825/)
   3. March 17-19: [Science and Instrumentation of the Second Interaction Region for the EIC](https://indico.bnl.gov/event/10677/)
 * Also March 15-16: Detector agnostic [EIC Calorimetry meeting](https://indico.phy.ornl.gov/event/38/)
+
+# Minutes
+* The JPAC group has been focused on the COMPASS eta-pi studies recently, so we'll wait for a future meeting to discuss the semi-inclusive calculations
+* Derek gave a detailed presentation of his light-weight implementation of eic-smear and results for all the beam energy configurations with the XYZ elSpectro generators.  There was some discussion about how to blend low/high energy models from jpacPhoto, which would require some interpolation in the intermediate W regions
+* In terms of observables we're aiming to measure we also discussed some relevant: 
+  * linear polarization: available if detecting e- in the central detector (limited to larger Q^2)
+  * circular polarization: larger acceptance at low-Q^2 in the backward tagger
+  * dsigma/dt: may require measurement of recoil proton (or neutron) for good resolution on t
+  * All these scenarios will need to be studied in future simulations, likely with the detector-specific geometries
+* Detector proposal kickoff meetings: We discussed the recent and upcoming detector proposal kickoff meetings (linked above).  Daniel, Derek and Justin were invited to present at the 2nd IR workshop after this meeting.  At a future meeting we'll discuss the ongoing development of these proposals and proto-collaborations and how our group might interface with them.
