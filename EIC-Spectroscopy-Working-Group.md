@@ -8,7 +8,7 @@
 * [Slides from previous meetings](https://wm1693.box.com/s/lyakwzirnu5hk28gomr4sy3813i0f8yw)
 * [[EIC Spectroscopy Meeting: 1.27.21]]
 * [[EIC Spectroscopy Meeting: 3.10.21]]
-* [[EIC Spectroscopy Meeting: 4.6.21]]
+* [[EIC Spectroscopy Meeting: 4.7.21]]
 
 
 # Talks at previous workshops:
