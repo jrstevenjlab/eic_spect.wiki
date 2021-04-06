@@ -1,6 +1,6 @@
 # Meeting Coordiantes
 * BlueJeans: https://bluejeans.com/737238029
-* April 6, 2021, 10 am Eastern time
+* April 7, 2021, 10 am Eastern time
 
 # Agenda
 * Theory updates - Daniel
