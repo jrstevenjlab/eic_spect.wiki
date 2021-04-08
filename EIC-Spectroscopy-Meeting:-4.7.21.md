@@ -3,7 +3,7 @@
 * April 7, 2021, 10 am Eastern time
 
 # Agenda
-* Theory updates - Daniel
+* [Semi-inclusive theory updates](https://wm1693.box.com/s/znci9qrz8uyf1a81g8hbnytszh74nz23) - Daniel
 * elSpectro updates
 * Discussion of collaboration forming efforts:
   1. February 21: [ECCE kickoff workshop](https://www.ecce-eic.org/feb-21-workshop) i.e. IP8 (sPHENIX -> EIC)
