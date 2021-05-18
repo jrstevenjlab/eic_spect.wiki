@@ -9,6 +9,7 @@
 * [[EIC Spectroscopy Meeting: 1.27.21]]
 * [[EIC Spectroscopy Meeting: 3.10.21]]
 * [[EIC Spectroscopy Meeting: 4.7.21]]
+* [[EIC Spectroscopy Meeting: 5.19.21]]
 
 
 # Talks at previous workshops:
