@@ -11,6 +11,6 @@
   * [EIC@IP6](https://sites.temple.edu/eicatip6/): now named ATHENA
   * [CORE recent workshop](https://indico.jlab.org/event/444/)
 * 2nd IR optimized for low to medium energy high luminosity: 
-  * [1st workshop (March)](https://indico.bnl.gov/event/10677/), expect 2nd workshop in July
+  * [1st workshop (March)](https://indico.bnl.gov/event/10677/), [2nd workshop in July](https://indico.bnl.gov/event/11669/timetable/)
   * Writing White Paper this year where expect spectroscopy will be highlighted
 * ECCE and EIC@IP6 both forming Institutional Boards where more details are provided regularly
