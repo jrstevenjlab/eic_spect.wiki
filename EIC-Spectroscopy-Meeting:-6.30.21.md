@@ -9,3 +9,4 @@
 * [ATHENA](https://sites.temple.edu/eicatip6/) simulation studies
 * [Upcoming PSQ@EIC: Precision Studies on QCD at EIC (previously 2nd IR) workshop July 19-23](https://indico.bnl.gov/event/11669/timetable/)
 * AOB
+** Proposal for [CFNS Workshop]{https://www.stonybrook.edu/cfns/activities/conferences.php} submitted on "Exotic heavy meson spectroscopy and structure with EIC", proposed in-person meeting in early 2022.
