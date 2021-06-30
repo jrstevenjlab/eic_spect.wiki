@@ -5,7 +5,7 @@
 # Agenda
 * Semi-inclusive theory updates
 * elSpectro generator updates
-* ECCE simulation studies
-* ATHENA simulation studies
+* [ECCE](https://www.ecce-eic.org) simulation studies
+* [ATHENA](https://sites.temple.edu/eicatip6/) simulation studies
 * [PSQ@EIC Meeting: Precision Studies on QCD at EIC (previously 2nd IR) workshop July 19-23](https://indico.bnl.gov/event/11669/timetable/)
 * AOB
