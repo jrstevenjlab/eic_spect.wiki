@@ -8,7 +8,8 @@
 * Semi-inclusive theory updates
 * elSpectro generator updates
 * [ECCE](https://www.ecce-eic.org) simulation studies
-* [ATHENA](https://sites.temple.edu/eicatip6/) simulation studies
+* [ATHENA](https://sites.temple.edu/eicatip6/) simulation studies: [generated Psi2S, X, Y -> J/psi pi+pi-](https://wm1693.box.com/s/uvd3avskxatu7rt7q6xf0lae5ahhceme)
 * [CORE](https://indico.jlab.org/event/465/) simulation studies
 * AOB
+  * Snowmass [restart announced](https://snowmass21.org/announcements): expect White Papers to be due by end of 2021.
   * Proposal for [CFNS Workshop](https://www.stonybrook.edu/cfns/activities/conferences.php) submitted on "Exotic heavy meson spectroscopy and structure with EIC" accepted.  Planning for in-person meeting in early 2022.
