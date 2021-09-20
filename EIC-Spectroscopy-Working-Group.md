@@ -12,6 +12,7 @@
 * [[EIC Spectroscopy Meeting: 5.19.21]]
 * [[EIC Spectroscopy Meeting: 6.30.21]]
 * [[EIC Spectroscopy Meeting: 8.25.21]]
+* [[EIC Spectroscopy Meeting: 9.21.21]]
 
 # Talks at previous workshops:
 * Jan 25-29: EIC Opportunities for Snowmass https://indico.bnl.gov/event/9376/overview
