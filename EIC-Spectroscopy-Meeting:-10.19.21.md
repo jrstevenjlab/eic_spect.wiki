@@ -13,5 +13,5 @@
   * Precision QCD Studies White Paper (Derek)
 * Snowmass: expect White Papers to be due by Feb 2022 (Sean)
   * Considering combined photoproduction White Paper: EIC, JLab 12 GeV and potential JLab upgrade 24 GeV
-* [CFNS Workshop](https://www.stonybrook.edu/cfns/activities/conferences.php): Exotic heavy meson spectroscopy and structure with EIC" accepted.  
+* [CFNS Workshop](https://www.stonybrook.edu/cfns/activities/conferences.php): Exotic heavy meson spectroscopy and structure with EIC  
   * Planning for in-person meeting in early 2022 (dates TBD)
