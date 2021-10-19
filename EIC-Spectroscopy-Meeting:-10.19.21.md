@@ -6,7 +6,7 @@
 # Agenda
 * Semi-inclusive theory updates
 * elSpectro generator updates
-* Reminder of detector proposals: deadline to be submitted is December 1st
+* Reminder of detector proposals: deadline to be submitted to DOE is December 1st
   * [ECCE](https://www.ecce-eic.org) simulation studies
   * [ATHENA](https://sites.temple.edu/eicatip6/) simulation studies
   * [CORE](https://indico.jlab.org/event/465/) simulation studies
